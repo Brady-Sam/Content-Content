@@ -175,12 +175,12 @@ Sold as a sequence rather than a menu. Published prices are always "from", never
 
 | | Price | On the site |
 |---|---|---|
-| **Clarity Check** | €300, fixed, credited against follow-on work | `/services/` "Where to start", the only item since 27 October 2026. Own page at `/services/clarity-check/`, live 27 October 2026 |
+| **Clarity Check** | From €2,500, credited against follow-on work (was €300 fixed until 30 November 2026) | `/services/` "Where to start", the only item since 27 October 2026. Own page at `/services/clarity-check/`, live 27 October 2026, rescoped 30 November 2026 as a whole-product UX review for funded startups |
 | **Flow Rebuild** | From €4,500 | Taken out of "Where to start" on 27 October 2026. Its page `/services/flow-rebuild/` stays live, but nothing on the site links to it any more (the last link, in a field note, moved to the Clarity Check on 27 October 2026). Retire it with a 301 to `/services/clarity-check/` if Sam decides to. About, Contact and the case studies point to the Clarity Check since 27 October 2026. Under review: Sam expects to retire it if no Clarity Check ends in a Rebuild-shaped stage |
 | **Embedded content design** | Day rate | Never published. Quoted when asked. |
 | **Content System** | From €7,500, four weeks | Own page, not yet built |
 
-**Flow Review was withdrawn on 21 August 2026** and its page pulled down, `_redirects` 301s the URL to `/services/`. Do not reintroduce it. The **Clarity Check** (named 26 October 2026) is a separate offer, not the Review coming back: a smaller, cheaper check of one path (first visit to first real task), sold call-first, ending in a priced backlog, with its fee credited against the next step. It's the only published price that isn't "from", because its boundary is fixed. The diagnostic work did not disappear, it folded into the Flow Rebuild, which now opens by auditing the journey. One reference survives on `/services/flow-rebuild/`, a precondition in "What I need from you" saying a completed Review is required, and it still needs rewriting.
+**Flow Review was withdrawn on 21 August 2026** and its page pulled down, `_redirects` 301s the URL to `/services/`. Do not reintroduce it. The **Clarity Check** (named 26 October 2026) is a separate offer, not the Review coming back. Since 30 November 2026 it's a whole-product UX review led by the words, sold call-first, priced "from" (Sam sends a fixed price after the call, never on it), ending in a report and a priced backlog, with its fee credited against the next step. The Clarity Check page alone uses "Content Content" instead of "we" (Sam's call, this page only). The diagnostic work did not disappear, it folded into the Flow Rebuild, which now opens by auditing the journey. One reference survives on `/services/flow-rebuild/`, a precondition in "What I need from you" saying a completed Review is required, and it still needs rewriting.
 
 Rules that shape the copy:
 
